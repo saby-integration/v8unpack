@@ -182,7 +182,7 @@ class MetaDataObject(MetaObject):
             self.encode_header()
             helper.brace_file_write(self.header['header'], dest_dir, file_name)
             self.file_list.append(file_name)
-            self.write_encode_code(dest_dir)
+            self.write_encode_code(dest_dir, comment_directive=self.version_not_support_directives())
         except Exception as err:
             raise ExtException(parent=err,
                                detail=f'{self.__class__.__name__} {self.header["name"]} {self.header["uuid"]}')

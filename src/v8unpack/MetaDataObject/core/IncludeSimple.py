@@ -43,5 +43,5 @@ class IncludeSimple(MetaDataObject):
 
     def write_encode_object(self, dest_dir):
         self.encode_header()
-        self.write_encode_code(dest_dir)
+        self.write_encode_code(dest_dir, comment_directive=self.version_not_support_directives())
 

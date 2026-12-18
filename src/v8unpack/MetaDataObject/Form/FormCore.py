@@ -343,8 +343,9 @@ class FormCore(SimpleNameFolder):
             helper.makedirs(_code_dir, exist_ok=True)
             helper.brace_file_write(self.form[0], _code_dir, 'form')
             _encoding = self.header.get('code_encoding_obj', 'utf-8-sig')
+            comment_directive = self.version_not_support_directives()
             self.write_raw_code(self.code.get('obj', ''), _code_dir, 'module', encoding=_encoding,
-                                comment_directive=True)
+                                comment_directive=comment_directive)
 
     @classmethod
     def get_last_level_array(cls, data):

@@ -48,7 +48,8 @@ class MetaObject:
 
     def version_not_support_directives(self):
         old_version = ['802', '801']
-        return self.obj_version in old_version or self.get_options('version', '803') in old_version
+        # return self.obj_version in old_version or self.get_options('version', '803') in old_version
+        return self.get_options('version') in old_version
 
     def decode_header(self, header_data, *, id_in_separate_file=True):
         try:
