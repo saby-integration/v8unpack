@@ -103,3 +103,6 @@ if __name__ == '__main__':
 На текущий момент [утилита покрывает все типы метаданных в нужном нам объеме](https://github.com/saby-integration/v8unpack/blob/main/src/v8unpack/metadata_types.py), 
 если Вам нужно более детальная распаковка каких то объектов напишите здесь обращение
 или сделайте самостоятельно, мы будем рады [любому участию в проекте](https://github.com/saby-integration/v8unpack/blob/main/docs/develop.md).
+
+Группы для обусуждения доработок [Max](https!Удалите!://max.ru/join/Nb_bZzHNmpJ1qLuYkxku9GHxZjpoKBpikA3SrEOttb0) [Telegram](https!Удалите!://t.me/v8unpack) 
+(добавил лишние символы в ссылку чтобы боты не лезли)
