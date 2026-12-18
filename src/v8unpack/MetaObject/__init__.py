@@ -17,8 +17,8 @@ class MetaObject:
     _obj_name = None
 
     re_meta_data_obj = re.compile('^[^.]+\.json$')
-    directive_1c_uncomment = re.compile('(?P<n>\\n)(?P<d>#Область|#КонецОбласти|&НаСервере|&НаКлиенте)')
-    directive_1c_comment = re.compile('(?P<n>\\n)(?P<c>// v8unpack )(?P<d>[#|&])')
+    directive_1c_uncomment = re.compile('(?P<n>\\r?\\n|^)(?P<d>#Область|#КонецОбласти|&НаСервере|&НаКлиенте)')
+    directive_1c_comment = re.compile('(?P<n>\\r?\\n|^)(?P<c>// v8unpack )(?P<d>[#|&])')
 
     def __init__(self, *, meta_obj_class=None, obj_version='803', options=None):
         self.meta_obj_class = meta_obj_class
