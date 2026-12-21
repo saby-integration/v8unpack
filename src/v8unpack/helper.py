@@ -139,7 +139,7 @@ def decode_header(meta_obj, header: list, *, id_in_separate_file=True):
     # obj['h0'] = header[0]
     # obj['h5'] = header[5:]
     if id_in_separate_file:
-        header[1][2] = 'в отдельном файле'
+        header[1][2] = 'id в отдельном файле'
         # header[2] = 'в отдельном файле'
 
 

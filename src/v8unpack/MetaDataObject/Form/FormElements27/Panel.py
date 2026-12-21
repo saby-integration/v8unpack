@@ -256,7 +256,7 @@ class Panel(FormElement):
                 self.elements_data[elem_id]['info'] = page_info
 
             del raw_data[pages_info_offset + 1: pages_info_offset + 1 + pages_info_count]
-            raw_data[pages_info_offset] = 'в отдельном файле'
+            raw_data[pages_info_offset] = 'page info в отдельном файле'
 
         pages_offset = self.pages_offset(raw_data)
         try:
